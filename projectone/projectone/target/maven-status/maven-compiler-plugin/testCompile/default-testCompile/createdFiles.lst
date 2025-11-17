@@ -1,0 +1,4 @@
+com\example\projectone\ProjectoneApplicationTests.class
+com\example\projectone\Controller\AuthControllerTest.class
+com\example\projectone\Controller\PropertyControllerTest.class
+com\example\projectone\Controller\UserControllerTest.class
